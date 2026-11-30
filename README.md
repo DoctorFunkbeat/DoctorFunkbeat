@@ -43,7 +43,7 @@ ${{\color{#35857D}\normalsize{\textsf{𝐅𝐮𝐧𝐤𝐛𝐞𝐚𝐭 ٫ 𝐋�
 
 𝓚okoro (𝐝𝐚𝐝/𝐦𝐨𝐦!)
 
-𝓓ino (𝐦𝐨𝐦!)
+𝓓ino
 
 𝓒heddar
 
